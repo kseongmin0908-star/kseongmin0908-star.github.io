@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kseongmin0908-star.github.io/korea-terrain-map/sitemap.xml
