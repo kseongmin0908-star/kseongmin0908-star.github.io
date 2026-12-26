@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>한반도 지형 학습 지도 · 3D 지도와 글로 읽는 설명</title>
-<meta name="description" content="3D 지형 지도로 강의 흐름, 산맥과 산의 높이, 고개와 강으로 나뉜 지역 이름을 익히는 무료 학습 사이트입니다. 초·중·고 학생부터 지리가 궁금한 어른까지 누구나 로그인 없이 바로 쓸 수 있어요.">
+<title>한반도 지형 학습 지도 – 3D로 배우는 대한민국 지리 사이트</title>
+<meta name="description" content="우리나라 산맥·강·산의 자리와 이름을 3D 지도, 쉬운 글, 퀴즈로 배우는 지리 학습 사이트예요. 초·중·고 학생부터 어른까지 로그인 없이 무료로 쓸 수 있어요.">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://kseongmin0908-star.github.io/">
 <meta name="theme-color" content="#1d2830">
 <link rel="icon" type="image/png" sizes="192x192" href="/korea-terrain-map/img/icon-192.png">
@@ -13,45 +14,108 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="한반도 지형 학습 지도">
 <meta property="og:url" content="https://kseongmin0908-star.github.io/">
-<meta property="og:title" content="한반도 지형 학습 지도">
-<meta property="og:description" content="3D 지형 지도로 강의 흐름, 산맥과 산의 높이, 고개와 강으로 나뉜 지역 이름을 익혀요. 초·중·고 학생부터 지리가 궁금한 어른까지 누구나 로그인 없이 무료로 쓸 수 있어요.">
+<meta property="og:title" content="한반도 지형 학습 지도 – 3D로 배우는 대한민국 지리 사이트">
+<meta property="og:description" content="우리나라 산맥·강·산의 자리와 이름을 3D 지도, 쉬운 글, 퀴즈로 배우는 지리 학습 사이트예요. 초·중·고 학생부터 어른까지 로그인 없이 무료로 쓸 수 있어요.">
 <meta property="og:image" content="https://kseongmin0908-star.github.io/korea-terrain-map/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="3D 한반도 지형 지도 위에 강과 산맥이 그려진 학습 사이트 소개 이미지">
+<meta property="og:image:alt" content="산맥과 산 이름이 적히고 강이 그려진 한반도 3D 입체지도와 사이트 이름 '한반도 지형 학습 지도'">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://kseongmin0908-star.github.io/#website","name":"한반도 지형 학습 지도","url":"https://kseongmin0908-star.github.io/","inLanguage":"ko-KR"}
+</script>
 <style>
-:root { --paper: #f4efe4; --ink: #1d2830; --ink-2: #4a5560; --line: #d6ccb6; --link: #15598f; }
+:root { --paper: #f4efe4; --card: #fbf8f1; --ink: #1d2830; --ink-2: #4a5560; --line: #d6ccb6; --link: #15598f; --accent: #b0402a; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.7 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; word-break: keep-all; overflow-wrap: break-word; }
-main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-h1 { font-size: 1.9rem; line-height: 1.3; margin: 0 0 1rem; }
-h2 { font-size: 1.15rem; margin: 2.5rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+main { max-width: 60rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+h1 { font-size: 2.1rem; line-height: 1.25; letter-spacing: -.02em; margin: 0 0 .6rem; }
+h2 { font-size: 1.3rem; line-height: 1.4; margin: 2.8rem 0 .7rem; }
+h3 { font-size: 1.05rem; line-height: 1.45; margin: 0 0 .25rem; }
 p { margin: 0 0 1rem; }
 a { color: var(--link); }
 a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.go { display: inline-block; margin: .5rem 0 1rem; padding: .8rem 1.4rem; border-radius: .6rem; background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none; }
-.go:hover { background: #2c3d49; }
-ul { margin: 0; padding-left: 1.2rem; }
-li { margin: .35rem 0; }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2.2rem; align-items: center; }
+.go { display: inline-block; margin: .3rem 0 .4rem; padding: .85rem 1.6rem; border-radius: .6rem; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.go:hover { background: #8f3220; }
+.small { font-size: .88rem; color: var(--ink-2); line-height: 1.55; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .7rem; background: #cfdbe3; }
+figcaption { margin-top: .4rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .7rem; }
+.cards a { display: block; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .7rem; background: var(--card); color: var(--ink); text-decoration: none; }
+.cards a:hover { border-color: var(--ink-2); }
+.cards b { display: block; }
+.cards span { font-size: .9rem; color: var(--ink-2); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.2rem 2rem; }
+.facts p { margin: 0 0 .2rem; }
+.read { margin: 0; padding-left: 1.2rem; columns: 2 18rem; column-gap: 2.5rem; }
+.read li { padding: .25rem 0; break-inside: avoid; }
+@media (max-width: 760px) {
+  main { padding-top: 1.6rem; }
+  h1 { font-size: 1.75rem; }
+  .top { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+}
 </style>
 </head>
 <body>
 <main>
+<div class="top">
+<div>
 <h1>한반도 지형 학습 지도</h1>
-<p>3D 지형 위에서 강이 어디서 시작해 어디로 흘러가는지, 산맥과 산의 높이, 고개와 강을 기준으로 나뉜 지역 이름(관북·관서·관동·호서·호남·영남)을 익히는 무료 학습 사이트입니다. 초·중·고 학생부터 지리가 궁금한 어른까지 누구나 로그인 없이 바로 쓸 수 있어요.</p>
+<p>대한민국 지형을 <b>3D 지도와 쉬운 글로</b> 배우는 지리 사이트예요. 강이 어디서 시작해 어디로 가는지, 산맥이 어떻게 뻗어 있는지, 영남·호남 같은 지역 이름이 무엇을 기준으로 붙었는지 볼 수 있어요.</p>
 <p><a class="go" href="/korea-terrain-map/">3D 지도 열기</a></p>
+<p class="small">초·중·고 학생부터 지리가 궁금한 어른까지, 로그인 없이 무료로 쓸 수 있어요.</p>
+</div>
+<figure>
+<img src="/korea-terrain-map/learn/img/korea-3d-relief-map.jpg" width="1280" height="1200" alt="한반도 3D 입체지도. 백두산에서 한라산까지 높고 낮은 땅 위에 산맥과 강, 산 이름이 적혀 있고 울릉도와 독도도 보인다" fetchpriority="high">
+<figcaption class="small">산 높이를 3배로 키워 그린 한반도예요. 강과 산맥의 선은 대략 그린 것이라 실제와 조금 달라요. 고도: AWS Terrain Tiles, 강·산 위치: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> 기여자</figcaption>
+</figure>
+</div>
+
+<h2>무엇부터 볼까요?</h2>
+<div class="cards">
+<a href="/korea-terrain-map/"><b>3D 지도</b><span>강·산맥·산을 눌러 설명 읽기</span></a>
+<a href="/korea-terrain-map/learn/3d-map.html"><b>한국 입체지도 보는 법</b><span>돌리고 기울이는 법, 높이 키우기</span></a>
+<a href="/korea-terrain-map/learn/quiz.html"><b>한국 지리 퀴즈</b><span>지도에서 찾고 보기에서 고르는 112문제</span></a>
+<a href="/korea-terrain-map/learn/blank-map.html"><b>한국 지리 백지도</b><span>산맥·강·산 이름 쓰기, A4 인쇄</span></a>
+</div>
+
+<h2>우리나라 지형, 이 세 가지부터</h2>
+<div class="facts">
+<section>
+<h3>동쪽이 높고 서쪽이 낮아요</h3>
+<p>높은 태백산맥이 동해 쪽으로 치우쳐 있어요. 그래서 한강, 금강, 낙동강 같은 큰 강은 대부분 황해나 남해로 흘러요.</p>
+<p><a href="/korea-terrain-map/learn/range/">우리나라 산맥 지도</a></p>
+</section>
+<section>
+<h3>가장 높은 산은 백두산이에요</h3>
+<p>백두산은 2,744m예요. 남한에서는 한라산(1,947m), 지리산(1,915m), 설악산(1,708m) 순으로 높아요.</p>
+<p><a href="/korea-terrain-map/learn/peak/">주요 산 높이 순서</a></p>
+</section>
+<section>
+<h3>가장 긴 강은 압록강이에요</h3>
+<p>남한에서 가장 긴 강은 낙동강이에요. 북한강과 남한강은 양평 두물머리에서 만나 한강이 돼요.</p>
+<p><a href="/korea-terrain-map/learn/river/">우리나라 강 길이와 지도</a></p>
+</section>
+</div>
+
 <h2>글로 읽는 설명</h2>
-<ul>
-<li><a href="/korea-terrain-map/learn/">설명 모아 보기</a></li>
-<li><a href="/korea-terrain-map/learn/#river">강: 발원지·하구와 이름이 바뀌는 곳</a></li>
-<li><a href="/korea-terrain-map/learn/#range">산맥 · 산줄기</a></li>
-<li><a href="/korea-terrain-map/learn/#peak">산 (높은 순)</a></li>
-<li><a href="/korea-terrain-map/learn/#point">고개 · 발원지 · 합류점 · 저수지</a></li>
-<li><a href="/korea-terrain-map/learn/#landform">대표 지형 사례</a></li>
-<li><a href="/korea-terrain-map/learn/#territory">우리 영역: 바다·하늘·땅의 끝</a></li>
-<li><a href="/korea-terrain-map/learn/#tour">주제 투어 (글로 읽기)</a></li>
+<ul class="read">
+<li><a href="/korea-terrain-map/learn/">우리나라 강·산·지형 설명 모아 보기</a></li>
+<li><a href="/korea-terrain-map/learn/regions.html">영남·호남·관동, 지역 이름의 기준</a></li>
+<li><a href="/korea-terrain-map/learn/sido.html">경상도·전라도, 도 이름의 유래</a></li>
+<li><a href="/korea-terrain-map/learn/point/">고개·발원지·합류점</a></li>
+<li><a href="/korea-terrain-map/learn/basins.html">강의 유역 한눈에 보기</a></li>
+<li><a href="/korea-terrain-map/learn/landform/">대표 지형 사례 22곳</a></li>
+<li><a href="/korea-terrain-map/learn/territory/">우리나라의 영역: 바다·하늘·땅의 끝</a></li>
+<li><a href="/korea-terrain-map/learn/parks.html">국립공원 24곳</a></li>
+<li><a href="/korea-terrain-map/learn/terms.html">한국지리 지형 용어 사전</a></li>
 </ul>
+
+<h2>이 사이트는</h2>
+<p>KFreeThinker가 만들고 고쳐요. 공부할 때 쓰는 지도라서 공식 지도는 아니에요. 강·산·지형 같은 항목 설명마다 자료가 얼마나 정확한지 함께 적어 두었고, 출처는 <a href="/korea-terrain-map/learn/about.html">만든 이유와 자료 출처</a>에 모아 두었어요. 틀린 곳을 찾았다면 <a href="/korea-terrain-map/learn/board.html">게시판</a>에 알려 주세요.</p>
 </main>
 </body>
 </html>
